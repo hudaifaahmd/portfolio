@@ -9,6 +9,9 @@
         <div class="cert-title">{{ cert.title }}</div>
         <div class="cert-meta">{{ cert.issuer }} · {{ cert.date }}</div>
         <button class="cert-view" data-i="{{ loop.index0 }}" type="button">View larger</button>
+        {% if cert.verificationUrl %}
+        <p><a href="{{ cert.verificationUrl }}" target="_blank" rel="noopener">Verify on HackerRank</a></p>
+        {% endif %}
       </div>
       {% endfor %}
     </div>
